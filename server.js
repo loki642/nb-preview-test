@@ -1,3 +1,4 @@
+// Minimal HTTP server that responds to all requests with a small HTML "OK" page showing the request path.
 const http = require("http");
 const port = process.env.PORT || 3000;
 const host = process.env.HOST || "0.0.0.0";
